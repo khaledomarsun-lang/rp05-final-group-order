@@ -12,7 +12,8 @@ from rules import can_create, order_status
 # can_create(people, total_sar)  ->  True or False
 LIMIT_CASES = [
     (3, 150, True),  # example: normal order
-    # add TC1 and TC2 here, one per line
+    (2, 100, True),  # TC1: exactly 100 SAR with 2 people (edge of the minimum)
+    (2, 99, False),  # TC2: 99 SAR, just below the minimum
 ]
 
 # order_status(total_sar)  ->  "ready" or "on_hold"
